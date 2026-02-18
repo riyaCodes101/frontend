@@ -1,0 +1,39 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+img{
+    align-items: center;
+    text-align: center;
+    margin-left: 700px;
+    border-radius: 50%;
+
+}
+
+.info{
+    border: 2px solid black;
+    background-color: antiquewhite;
+    height: 500px;
+    width: 450;
+    border-radius: 40px;
+    box-shadow: 3px 3px 10px black;
+
+}
+
+body{
+    background-color: aliceblue;
+}
+h2{
+    text-align: center;
+    line-height: 9px;
+    color: black;
+}
+h3{
+    text-align: center;
+}
+.DETAILS{
+    margin-left: 9px;
+}
+.Email{
+    text-decoration: underline;
+}

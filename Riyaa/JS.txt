@@ -1,0 +1,89 @@
+JS Notes
+js is a scripting languages used to create dynamic content of websites.
+eg:- interactive forms, slidders
+code eg:-<button onclick="greet()">Click Me</button>
+<script>
+  function greet() {
+    alert("Hello, welcome to JavaScript!");
+  }
+</script>
+lopcation to put js:-
+inline js:- use olny few small propersites
+interal js:- used of script tag 
+external js:- make a external files
+variables:-it is a container
+to declared a variables in js we use "var","let" and const.......keyword follwed by the variables name 
+the varchar keyword is the main way for declear
+it is asseble within a entire function where it is declared becoz it has function scrope ...............where can be redeclared and resign
+ex:-1) var age=20;
+   console.log(age); 
+   2) let keyword was introduced in es6(ecma script2015)
+   to address the ratio ..........within the near block where
+   it is declared becoz it has a block scope 
+   variables declared with ...let can be resign but not redeclared with the some scope
+   eg:- let name ='riya';
+   console.log(name)
+   eg 2:- block scope with let :- if (true)
+   const:- it is also introduced in ....it has also block scope like 'let'but in const declaration of variables cannt be resign after sign by value.
+   eg:-  const variables
+   pi=3.14;
+   console.log(pi);
+   data types:-in js 
+   function 
+   js fuction is used to preform ....we use js function to many times to reuse  the code
+   ads of js function 
+   less coding 
+   <script>
+   function msg (){ alert"hello! this is msg" };
+   </script>
+   <input type="button" onclick="msg()" value="call function"/>   // html code
+
+
+
+
+
+   js fuction object:-
+   In js, the purpose of function constuctor is to create a new function object.It excute the code globally however call the constructor directly. A function is create  dynamically but in and unsecure way 
+   methods:-
+   1) Apply():- It is used to call a function contains this value and a single array  of arugement.
+   2) bind():-It is used to create a new function 
+   3) call():- It is used to call a function contain this value and an arugment list
+   4) tostring():-  It returns the result in a form of a string
+
+
+   18/07
+   js object:-js object is an object based languages everything is an object in js . JS is an tanlet noyt oplastic. we donn't create class to get the object but we direct create object 
+   creating obkjects in js
+   there aur three ways to create :-
+   sent
+
+   js objects methods:-
+   1. object.assign() :- this methods is used to copy enumerable and own properties from a source of object to target object .
+   2. object.create() :- this methods is usded to craete a new objext with specified object and property .
+   3. object.define() :- this methods is used to describe some beheavioal attributes of the prioperty .
+   4. obejct.define properties():- this methods is used to create or con-figure muktipoles objext properties.
+   5. obect.entries() ;_ this methods returns on array woith arrays of the key values pairs .
+   6. object.fridges() ;- this methods prevents    property from begiins remove 
+   7. object.getoverproperties() :- this methods return ap;roperty descripter for the specfied property of the specfies objects.
+   8. object.get own property descripter() :- this methods return all own property descripter of a given object .
+   9. object.get own property names() :- this methods return an array of al  property found 
+   10. onject.getown property symbol():- this methods retun all an array of al  symbol keys property 
+   11. object.get pototypeof():- this methods return the protitype of the specified object . 
+   12. object.is():-  this method determine whether the values are same values. 
+   13. object.is extensible() :- this methods  determines the object is extensible 
+   14. object.is frozen() :- rthis methods dertremines the object was frozen .
+   15. object.is sealed() :- this methods determine if an onjectb is sealed.
+   16. object.is keyed() :- thios methods return of an array object own properties names 
+   17. object.prevent extension():- this methods is used to any extension of an object.
+   18. object.set prototype of() :- this method  set the prototype of a specified object to another object.
+   19. object.seal () :- this methods prevents new property from being added and marked of all existing properties as non con figureable .
+   20. obect.values():- this methods return an array of values.
+
+
+
+   js array :-
+   js array is an object to represent a collection of similar typoes of object 
+   there are three ways to construct array in it :- 
+   1. js array literal:- 
+   
+    

@@ -1,0 +1,28 @@
+Css- Cascadding style sheet
+It is a language used to describe the style of a document
+h1 - selector
+color - properties
+green - value
+h1
+{
+    color:green;
+}
+cascadding p- stylr can be cascade from multiple source
+eg- brower default, external style sheet, inline style 
+which style takes presidence 
+1. style - sets the look
+2. color and fault- customize text and background
+3. layout- controls position and sizes
+4. selectors- target specific html element
+types of css
+1. inline
+2. internal 
+3. external
+selector
+1. element selector
+2. universal selector
+3. id selector
+4. class selector
+5.group selector
+6. descendent selector
+7. pseudo selector

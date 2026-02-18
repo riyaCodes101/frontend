@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Now - Hotel Paradise</title>
+  <link rel="stylesheet" href="/Hotel/CSS/hotel1.css">
+</head>
+<body>
+  <div class="booking-bg">
+    <header>
+      <h1>Book Your Stay</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book.html" class="active" >Book Now</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="booking-form-section">
+      <form class="booking-form">
+        <h2>Reserve Your Room</h2>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="e.g. +91 9876543210" required>
+
+        <label for="checkin">Check-In Date</label>
+        <input type="date" id="checkin" required>
+
+        <label for="checkout">Check-Out Date</label>
+        <input type="date" id="checkout" required>
+
+        <label for="room">Select Room Type</label>
+        <select id="room" required>
+          <option value="">-- Select Room --</option>
+          <option value="deluxe">Deluxe Room</option>
+          <option value="suite">Executive Suite</option>
+          <option value="family">Family Room</option>
+        </select>
+
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests" min="1" max="10" value="2">
+
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </section>
+
+
+    
+
+   <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Hotel Paradise</h3>
+      <p>Your perfect stay begins here. Where comfort meets luxury.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="book.html">Book Now</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact Info</h4>
+      <p>Email: info@hotelparadise.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Location: Goa, India</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Hotel Paradise. All rights reserved.</p>
+  </div>
+</footer>
+
+   
+  </div>
+</body>
+</html>
